@@ -589,3 +589,5 @@ with tab2:
 
     st.subheader("Resumen Marketing")
     st.write(datos_marketing.columns.tolist())
+
+
